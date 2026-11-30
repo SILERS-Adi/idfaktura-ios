@@ -23,6 +23,8 @@ concurrency:
 jobs:
   symulator:
     name: Kompilacja (symulator)
+    # przy wysyłce do TestFlight pomijamy — GitHub nie dawał drugiej maszyny macOS w jednym przebiegu
+    if: github.event_name != 'workflow_dispatch' || !inputs.testflight
     runs-on: macos-15
     timeout-minutes: 30
     steps:
@@ -68,7 +70,6 @@ jobs:
   testflight:
     name: TestFlight
     if: github.event_name == 'workflow_dispatch' && inputs.testflight
-    needs: symulator
     runs-on: macos-15
     timeout-minutes: 45
     env:
