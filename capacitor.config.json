@@ -1,0 +1,23 @@
+{
+  "appId": "pl.idfaktura.app",
+  "appName": "ID Faktura",
+  "webDir": "www",
+  "backgroundColor": "#F3F2ED",
+  "server": {
+    "url": "https://idfaktura.pl/app/",
+    "errorPath": "offline.html",
+    "allowNavigation": [
+      "idfaktura.pl",
+      "*.idfaktura.pl",
+      "faktura.silers.pl",
+      "konto.silers.pl"
+    ]
+  },
+  "ios": {
+    "contentInset": "never",
+    "allowsLinkPreview": false,
+    "limitsNavigationsToAppBoundDomains": false,
+    "preferredContentMode": "mobile",
+    "appendUserAgent": "IDFakturaIOS/1.0"
+  }
+}

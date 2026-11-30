@@ -1,0 +1,11 @@
+node_modules/
+*.p8
+*.p12
+*.mobileprovision
+*.cer
+build/
+DerivedData/
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+ios/App/App/config.xml
+.env
