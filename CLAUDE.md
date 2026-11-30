@@ -4,7 +4,7 @@
 Odpowiednik aplikacji na Androida (`ADRIA\idfaktura-android`, TWA). Zero osobnego kodu aplikacji —
 wdrożenie frontendu ID Faktury = aktualizacja u użytkowników bez nowej wersji w App Store.
 
-**Status (2026-11-30):** projekt założony, NIEOPUBLIKOWANY. Identyfikator `pl.idfaktura.app`, wersja 1.0 (1).
+**Status (2026-11-30):** kompiluje się na symulator (GitHub Actions, macos-15 + Xcode 26.3), NIEOPUBLIKOWANY w App Store. **Repo jest PUBLICZNE** (decyzja ownera 30.11 — prywatne blokowały rozliczenia Actions): nic poufnego tu nie commitować. Identyfikator `pl.idfaktura.app`, wersja 1.0 (1).
 
 ## Jak to działa
 
@@ -38,7 +38,7 @@ Po zmianie `capacitor.config.json` albo wtyczek: `npm install && npx cap sync io
 
 - [ ] potwierdzić płatne konto Apple Developer na firmę, sekrety w repo
 - [ ] rekord aplikacji w App Store Connect (`pl.idfaktura.app`), karta sklepu, zrzuty 6,9″ i iPad 13″
-- [ ] frontend: ukrycie cennika/checkoutu na iOS
+- [x] frontend: ukrycie cennika/checkoutu na iOS (faktura PR #121, wdrożone 30.11.2026)
 - [ ] test na urządzeniu: logowanie SSO, pobieranie i udostępnianie PDF, aparat (skaner, zdjęcia), mikrofon
 - [ ] funkcje natywne pod wytyczną 4.2 (udostępnianie PDF przez menu systemowe; powiadomienia — do decyzji)
 - [ ] usuwanie konta dostępne z aplikacji (jest `konto.silers.pl/account/delete` — dodać wejście w menu)
